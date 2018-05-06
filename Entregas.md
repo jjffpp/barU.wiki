@@ -8,4 +8,4 @@
 
 # Entrega 3
 [PGP](https://docs.google.com/document/d/1zNhIsNMt0nSsZOr29n5bnAbSsgdCl5GNDTxj_met9Ek/edit)
-[Riesgos](https://drive.google.com/drive/folders/1HKqHXPoeTFRZVCv0kAOOkl-dvq8afEdP)
+[Riesgos](https://docs.google.com/document/d/1s9BQGEwIW5mpYLT6IvXNPM7AN0wyYYpy9TdRpXnv6KU/edit)
