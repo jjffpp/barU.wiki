@@ -5,3 +5,7 @@
 
 # Entrega 2
 [Diagrama entidad relacion](https://drive.google.com/open?id=1KPf4pu9JIeox4MkTK6PazhjW9yzqV2Ak)
+
+# Entrega 3
+[PGP](https://docs.google.com/document/d/1zNhIsNMt0nSsZOr29n5bnAbSsgdCl5GNDTxj_met9Ek/edit)
+[Riesgos](https://drive.google.com/drive/folders/1HKqHXPoeTFRZVCv0kAOOkl-dvq8afEdP)
